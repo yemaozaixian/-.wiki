@@ -5,6 +5,6 @@
 
 2018年7月20日夜猫最新地址，请记好夜猫最新地址，以防您找不到夜猫
 
-## 夜猫地址１：[点击进入](https://www.333aaa.top)[www.333aaa.top](https://www.333aaa.top)
+## 夜猫地址１：[www.333aaa.top](https://www.333aaa.top)  [点击进入](https://www.333aaa.top)
 
-## 夜猫地址2：[点击进入](https://www.333kkk.top)[www.333kkk.top](http://www.333kkk.top)
+## 夜猫地址2：[www.333kkk.top](http://www.333kkk.top)  [点击进入](https://www.333kkk.top)
